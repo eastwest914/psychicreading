@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Psychic Norfolk offers expert Psychic Reading, Tarot Reading, Love Psychic, Relationship Psychic, Clairvoyant Reading & Spiritual Psychic Reading in Norfolk, VA. Call 757-257-3053."/>
+<meta name="keywords" content="Psychic Reading, Tarot Reading, Love Psychic, Relationship Psychic, Clairvoyant Reading, Spiritual Psychic Reading, Psychic Advisor, Medium Reading, Tarot Card Reading, Soulmate Psychic Reading, Norfolk VA"/>
+<meta property="og:title" content="Psychic Norfolk – Psychic Reading in Norfolk, VA"/>
+<meta property="og:description" content="Connect with a trusted Psychic Advisor in Norfolk, VA. Specializing in Psychic Reading, Tarot, Love & Relationship guidance."/>
+<meta property="og:url" content="http://callpsychicnow.com/"/>
+<title>Psychic Norfolk – Psychic Reading | Tarot | Love & Relationship Advisor in Norfolk, VA</title>
+<style>
+  :root{
+    --purple:#4a1a7a;
+    --purple-dark:#2d0f4e;
+    --gold:#c9a84c;
+    --gold-light:#f0d080;
+    --cream:#fdf8f0;
+    --text:#2a1a3e;
+    --muted:#6b5b7b;
+    --white:#fff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Georgia',serif;color:var(--text);background:var(--cream);}
+  a{color:inherit;text-decoration:none;}
+
+  /* NAV */
+  nav{
+    position:sticky;top:0;z-index:100;
+    background:var(--purple-dark);
+    display:flex;align-items:center;justify-content:space-between;
+    padding:0.75rem 2rem;
+    box-shadow:0 2px 10px rgba(0,0,0,.4);
+  }
+  .nav-logo{display:flex;align-items:center;gap:.75rem;}
+  .nav-logo img{height:48px;width:48px;object-fit:contain;border-radius:50%;border:2px solid var(--gold);}
+  .nav-logo span{color:var(--gold-light);font-size:1.15rem;font-weight:700;letter-spacing:.03em;}
+  .nav-links{display:flex;gap:1.5rem;list-style:none;}
+  .nav-links a{color:#ddd;font-size:.9rem;font-family:Arial,sans-serif;transition:color .2s;}
+  .nav-links a:hover{color:var(--gold-light);}
+  .nav-cta a{
+    background:var(--gold);color:var(--purple-dark);
+    padding:.5rem 1.1rem;border-radius:4px;
+    font-family:Arial,sans-serif;font-weight:700;font-size:.9rem;
+    white-space:nowrap;transition:background .2s;
+  }
+  .nav-cta a:hover{background:var(--gold-light);}
+
+  /* HERO */
+  .hero{
+    min-height:92vh;
+    background:linear-gradient(160deg,var(--purple-dark) 0%,#1a0a30 55%,#0d0520 100%);
+    display:flex;align-items:center;justify-content:center;
+    text-align:center;padding:4rem 1.5rem;
+    position:relative;overflow:hidden;
+  }
+  .hero::before{
+    content:'✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦';
+    position:absolute;top:1.5rem;width:100%;text-align:center;
+    color:rgba(201,168,76,.18);font-size:1rem;letter-spacing:6px;
+  }
+  .hero-img{
+    position:absolute;inset:0;
+    background:url('https://www.psychicsource.com/root_images/ps/images/landing-pages/sliding-scale-reveal/seasons/seasons-hero-03-md.webp') center/cover no-repeat;
+    opacity:.15;
+  }
+  .hero-content{position:relative;max-width:760px;}
+  .hero-badge{
+    display:inline-block;
+    border:1px solid var(--gold);color:var(--gold);
+    font-family:Arial,sans-serif;font-size:.8rem;letter-spacing:.15em;text-transform:uppercase;
+    padding:.35rem 1rem;border-radius:30px;margin-bottom:1.4rem;
+  }
+  .hero h1{
+    font-size:clamp(2rem,5vw,3.4rem);color:var(--white);
+    line-height:1.2;margin-bottom:1rem;
+  }
+  .hero h1 span{color:var(--gold-light);}
+  .hero p{
+    color:#ccc;font-size:1.1rem;line-height:1.8;margin-bottom:2rem;
+    font-family:Arial,sans-serif;
+  }
+  .hero-btns{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;}
+  .btn-primary{
+    background:var(--gold);color:var(--purple-dark);
+    padding:.85rem 2rem;border-radius:5px;font-weight:700;
+    font-family:Arial,sans-serif;font-size:1rem;
+    transition:background .2s,transform .15s;
+  }
+  .btn-primary:hover{background:var(--gold-light);transform:translateY(-2px);}
+  .btn-secondary{
+    border:2px solid var(--gold);color:var(--gold);
+    padding:.85rem 2rem;border-radius:5px;font-weight:700;
+    font-family:Arial,sans-serif;font-size:1rem;
+    transition:background .2s,color .2s,transform .15s;
+  }
+  .btn-secondary:hover{background:rgba(201,168,76,.12);transform:translateY(-2px);}
+  .hero-hours{
+    color:rgba(255,255,255,.45);font-family:Arial,sans-serif;
+    font-size:.85rem;margin-top:1.4rem;
+  }
+
+  /* SECTION WRAPPER */
+  section{padding:5rem 1.5rem;}
+  .container{max-width:1080px;margin:0 auto;}
+  .section-label{
+    text-align:center;margin-bottom:.5rem;
+    font-family:Arial,sans-serif;font-size:.78rem;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--gold);
+  }
+  .section-title{
+    text-align:center;font-size:clamp(1.6rem,3vw,2.3rem);
+    color:var(--purple-dark);margin-bottom:.75rem;
+  }
+  .section-sub{
+    text-align:center;color:var(--muted);font-family:Arial,sans-serif;
+    font-size:1rem;line-height:1.7;max-width:620px;margin:0 auto 3rem;
+  }
+  hr.divider{
+    border:none;border-top:1px solid rgba(201,168,76,.3);
+    width:60px;margin:0.6rem auto 1.2rem;
+  }
+
+  /* ABOUT */
+  #about{background:var(--white);}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+  .about-img img{width:100%;border-radius:12px;box-shadow:0 8px 30px rgba(74,26,122,.2);}
+  .about-text h2{font-size:1.9rem;color:var(--purple-dark);margin-bottom:1rem;}
+  .about-text p{color:var(--muted);font-family:Arial,sans-serif;line-height:1.8;margin-bottom:1rem;}
+  .about-pills{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;}
+  .pill{
+    background:rgba(74,26,122,.08);color:var(--purple);
+    border:1px solid rgba(74,26,122,.2);
+    padding:.35rem .85rem;border-radius:20px;font-family:Arial,sans-serif;font-size:.83rem;
+  }
+
+  /* SERVICES */
+  #services{background:var(--cream);}
+  .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.8rem;}
+  .service-card{
+    background:var(--white);border-radius:10px;
+    padding:2rem 1.5rem;
+    box-shadow:0 4px 20px rgba(74,26,122,.08);
+    border-top:3px solid var(--gold);
+    transition:transform .2s,box-shadow .2s;
+  }
+  .service-card:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(74,26,122,.14);}
+  .service-icon{font-size:2rem;margin-bottom:.8rem;}
+  .service-card h3{color:var(--purple-dark);font-size:1.1rem;margin-bottom:.6rem;}
+  .service-card p{color:var(--muted);font-family:Arial,sans-serif;font-size:.93rem;line-height:1.7;}
+
+  /* WHY */
+  #why{background:linear-gradient(135deg,var(--purple-dark) 0%,#1e0a38 100%);color:var(--white);}
+  #why .section-title{color:var(--white);}
+  #why .section-sub{color:rgba(255,255,255,.65);}
+  #why .section-label{color:var(--gold-light);}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.5rem;}
+  .why-card{
+    background:rgba(255,255,255,.06);border:1px solid rgba(201,168,76,.2);
+    border-radius:10px;padding:1.8rem 1.4rem;text-align:center;
+    transition:background .2s;
+  }
+  .why-card:hover{background:rgba(255,255,255,.1);}
+  .why-icon{font-size:2rem;margin-bottom:.8rem;}
+  .why-card h3{color:var(--gold-light);font-size:1.05rem;margin-bottom:.55rem;}
+  .why-card p{color:rgba(255,255,255,.7);font-family:Arial,sans-serif;font-size:.9rem;line-height:1.7;}
+
+  /* FAQ */
+  #faq{background:var(--white);}
+  .faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:1rem;}
+  details{
+    border:1px solid rgba(74,26,122,.15);border-radius:8px;
+    overflow:hidden;background:var(--cream);
+  }
+  summary{
+    padding:1.1rem 1.4rem;cursor:pointer;
+    font-family:Arial,sans-serif;font-weight:700;font-size:.98rem;color:var(--purple-dark);
+    list-style:none;display:flex;justify-content:space-between;align-items:center;
+  }
+  summary::after{content:'＋';color:var(--gold);font-size:1.1rem;}
+  details[open] summary::after{content:'－';}
+  .faq-answer{
+    padding:0 1.4rem 1.1rem;
+    font-family:Arial,sans-serif;font-size:.93rem;color:var(--muted);line-height:1.75;
+  }
+
+  /* KEYWORDS */
+  #keywords{background:var(--purple-dark);padding:2.5rem 1.5rem;}
+  .kw-wrap{max-width:900px;margin:0 auto;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;}
+  .kw{
+    background:rgba(201,168,76,.12);color:var(--gold-light);
+    border:1px solid rgba(201,168,76,.25);
+    padding:.4rem 1rem;border-radius:20px;
+    font-family:Arial,sans-serif;font-size:.83rem;
+  }
+
+  /* CONTACT */
+  #contact{background:var(--cream);}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
+  .contact-info h3{color:var(--purple-dark);font-size:1.3rem;margin-bottom:1rem;}
+  .contact-detail{display:flex;gap:.8rem;align-items:flex-start;margin-bottom:1rem;}
+  .cicon{font-size:1.3rem;margin-top:.1rem;}
+  .contact-detail div{font-family:Arial,sans-serif;font-size:.95rem;color:var(--muted);line-height:1.6;}
+  .contact-detail strong{color:var(--purple-dark);}
+  .contact-detail a{color:var(--purple);font-weight:600;}
+  .contact-detail a:hover{color:var(--gold);}
+  .map-wrap iframe{width:100%;border-radius:10px;box-shadow:0 4px 20px rgba(74,26,122,.15);}
+
+  /* FOOTER */
+  footer{
+    background:var(--purple-dark);color:rgba(255,255,255,.5);
+    text-align:center;padding:1.6rem 1rem;
+    font-family:Arial,sans-serif;font-size:.83rem;
+  }
+  footer a{color:var(--gold);margin:0 .4rem;}
+
+  /* RESPONSIVE */
+  @media(max-width:720px){
+    .nav-links{display:none;}
+    .about-grid,.contact-grid{grid-template-columns:1fr;}
+    .about-img{order:-1;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="home">
+  <div class="nav-logo">
+    <img src="https://lh3.googleusercontent.com/sitesv/AA5AbUCZHeVtMoJLNU-iYmaDifqwz3xXjEpvLC5dlHNIWqu1xnVtNLIENWZf9LWk1-BgDbFt8ajDB0DT27yu-py-zBwBYOiNHrm2HDrs6F3jbegVSAmo7OL_L_sRvxy_q7as5M_7CGucEWg3FAnTFGV3dGonurFe3zqk2epR7JzGJGLn1ZX8vRH9y0h6GfhruGg=w16383" alt="Psychic Norfolk Logo"/>
+    <span>Psychic Norfolk</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-cta"><a href="tel:7572573053">📞 757-257-3053</a></div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-img"></div>
+  <div class="hero-content">
+    <div class="hero-badge">✦ Norfolk, VA ✦</div>
+    <h1>Clarity, Guidance &amp;<br/><span>Spiritual Insight</span> Await You</h1>
+    <p>Connect with Psychic Norfolk for transformative <strong style="color:#f0d080">Psychic Readings</strong>, Tarot guidance, Love &amp; Relationship advice, and deep spiritual wisdom — all tailored to your unique journey.</p>
+    <div class="hero-btns">
+      <a class="btn-primary" href="tel:7572573053">📞 Call Now: 757-257-3053</a>
+      <a class="btn-secondary" href="http://callpsychicnow.com/" target="_blank">Visit Website</a>
+    </div>
+    <p class="hero-hours">📍 440 Monticello Ave #1830, Norfolk, VA 23510</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img">
+        <img src="https://www.psychicsource.com/root_images/ps/images/landing-pages/sliding-scale-reveal/seasons/seasons-hero-03-md.webp" alt="Psychic Reading Norfolk VA"/>
+      </div>
+      <div class="about-text">
+        <h2>Your Trusted Psychic Advisor in Norfolk, VA</h2>
+        <p><strong>Psychic Norfolk</strong> is a premier destination for those seeking genuine spiritual clarity and intuitive guidance. Whether you're navigating love, relationships, career, or life's deeper questions, our gifted <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Psychic Advisor</a> are here to illuminate your path.</p>
+        <p>We specialize in <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Psychic Reading</a>, <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Tarot Card Reading</a>, <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Clairvoyant Reading</a>, and <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Love &amp; Relationship Reading</a> — each session delivered with compassion, confidentiality, and authentic spiritual insight.</p>
+        <p>Located in the heart of Norfolk, VA, we welcome both in-person visits and phone consultations so you can connect on your terms, whenever you need <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Spiritual Psychic Reading</a> guidance most.</p>
+        <div class="about-pills">
+          <span class="pill">✦ Gifted Psychic Advisors</span>
+          <span class="pill">✦ Confidential Sessions</span>
+          <span class="pill">✦ Compassionate Guidance</span>
+          <span class="pill">✦ Love &amp; Relationship Expert</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <p class="section-label">What We Offer</p>
+    <h2 class="section-title">Our Psychic Reading Services</h2>
+    <hr class="divider"/>
+    <p class="section-sub"></p>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">🔮</div>
+        <h3>Psychic Reading</h3>
+        <p>Our core service and specialty. A genuine <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Psychic Reading</a> at Psychic Norfolk taps into your energy field to reveal hidden truths, upcoming opportunities, and the guidance you need to move forward with confidence.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🃏</div>
+        <h3>Tarot Card Reading</h3>
+        <p>Unlock the wisdom of the Tarot. Our expert readers interpret the cards' powerful symbolism to shed light on your past, present, and future — giving you a clear perspective on the choices ahead. Book your <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Tarot Reading</a> today.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">💕</div>
+        <h3>Love &amp; Relationship Psychic</h3>
+        <p>Struggling in love? Our <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Love Psychic</a> and <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Relationship Psychic</a> sessions help you understand your romantic connections, identify <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Soulmate Psychic Reading</a> energy, and navigate heartbreak or new beginnings with spiritual clarity.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">👁️</div>
+        <h3>Clairvoyant Reading</h3>
+        <p>Our advisors use their gift of clear-seeing to perceive information beyond the physical senses — offering vivid, detailed insights. Schedule a <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Clairvoyant Reading</a> and uncover what surrounds your life right now.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🕊️</div>
+        <h3>Spiritual Psychic Reading</h3>
+        <p>Go deeper than surface-level answers. A <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Spiritual Psychic Reading</a> connects you with higher guidance, helping you understand your soul's purpose, spiritual blocks, and the universal forces shaping your journey.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🌙</div>
+        <h3>Medium Reading</h3>
+        <p>Find comfort and closure through our <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Medium Reading</a> sessions. Connect with loved ones who have passed on, receive their messages, and experience the healing power of knowing love never truly ends.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="container">
+    <h2 class="section-title">Why Choose Psychic Norfolk?</h2>
+    <hr class="divider" style="border-color:rgba(201,168,76,.4)"/>
+    <div class="why-grid">
+
+      <div class="why-card">
+        <div class="why-icon">✦</div>
+        <h3>Authentic Gifted Readers</h3>
+        <p>Every advisor at Psychic Norfolk is carefully vetted for genuine psychic ability. You receive honest, heartfelt <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--gold-light);font-weight:600;">Psychic Reading</a> sessions — never scripts or generic advice.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">🤝</div>
+        <h3>Compassionate &amp; Judgment-Free</h3>
+        <p>We create a safe, welcoming space for every client. Whether you need a <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--gold-light);font-weight:600;">Love And Relationship Reading</a> or life guidance, you'll be heard with empathy and guided without judgment.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">🔐</div>
+        <h3>Complete Confidentiality</h3>
+        <p>Your privacy matters deeply to us. Every <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--gold-light);font-weight:600;">Spiritual Psychic Reading</a> session is held in strict confidence — what you share stays between you and your advisor, always.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">🌟</div>
+        <h3>Personalized Guidance</h3>
+        <p>No two readings are alike. From <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--gold-light);font-weight:600;">Tarot Card Reading</a> to <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--gold-light);font-weight:600;">Clairvoyant Reading</a>, we tailor each session to your specific questions, energy, and goals.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">📞</div>
+        <h3>Convenient Access</h3>
+        <p>Reach us in person or by phone for a <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--gold-light);font-weight:600;">Soulmate Psychic Reading</a> or any other session whenever you need support. Spiritual guidance should be available when life calls for it.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">💎</div>
+        <h3>Years of Trusted Experience</h3>
+        <p>Psychic Norfolk has built a loyal community through consistent, accurate <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--gold-light);font-weight:600;">Medium Reading</a> and <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--gold-light);font-weight:600;">Psychic Advisor</a> sessions and a deep commitment to positive transformation.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <hr class="divider"/>
+    <div class="faq-list">
+
+      <details>
+        <summary>What is a Psychic Reading and how does it work?</summary>
+        <div class="faq-answer">A <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Psychic Reading</a> is a session in which a gifted psychic advisor tunes into your personal energy, aura, and the spiritual forces surrounding you. At Psychic Norfolk, our readers use a combination of intuition, clairvoyance, and spiritual tools such as Tarot cards to provide insights about your life, relationships, career, and future. You simply come with an open mind, share what's on your heart, and allow the guidance to flow.</div>
+      </details>
+
+      <details>
+        <summary>Can a Love Psychic really help with my relationship?</summary>
+        <div class="faq-answer">Absolutely. Our <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Love Psychic</a> and Relationship Psychic advisors specialize in matters of the heart. Whether you're questioning a current relationship, healing from heartbreak, searching for your soulmate, or wanting to understand a partner's true feelings, a Love Psychic Reading can reveal hidden dynamics, emotional blocks, and the most likely path forward — empowering you to make decisions from a place of clarity rather than confusion.</div>
+      </details>
+
+      <details>
+        <summary>What is the difference between a Clairvoyant Reading and a Tarot Reading?</summary>
+        <div class="faq-answer">A <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Clairvoyant Reading</a> relies primarily on the advisor's innate psychic gift of "clear seeing" — the ability to perceive visions, symbols, and information about you or situations in your life beyond the physical senses. A Tarot Card Reading uses a structured deck of 78 symbolic cards as a spiritual tool to channel guidance and uncover answers. Many of our advisors at Psychic Norfolk are skilled in both, and may combine these approaches for a richer, more detailed reading.</div>
+      </details>
+
+      <details>
+        <summary>Do I need to prepare anything before my session?</summary>
+        <div class="faq-answer">No elaborate preparation is needed — just come as you are. It helps to spend a few quiet moments beforehand reflecting on the questions or areas of your life you'd most like guidance on. Having a few focused questions ready can help direct the session, though many clients find that our <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Psychic Advisor</a> intuitively knows what areas need attention even without being told. Most importantly, approach your reading with an open mind and a willingness to receive honest insight.</div>
+      </details>
+
+      <details>
+        <summary>How do I book a Psychic Reading at Psychic Norfolk?</summary>
+        <div class="faq-answer">Booking a session is easy! You can call us directly at <a href="tel:7572573053">757-257-3053</a> to schedule an appointment or ask any questions. You may also visit us in person at <strong>440 Monticello Ave #1830, Norfolk, VA 23510</strong>, or reach out through our website at <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">callpsychicnow.com</a> for a <a href="http://callpsychicnow.com/" target="_blank" style="color:var(--purple);font-weight:600;">Spiritual Psychic Reading</a>. We offer flexible scheduling and are happy to accommodate walk-ins when availability allows.</div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- KEYWORDS -->
+<section id="keywords">
+  <div class="kw-wrap">
+    <span class="kw">Psychic Reading</span>
+    <span class="kw">Tarot Reading</span>
+    <span class="kw">Love Psychic</span>
+    <span class="kw">Relationship Psychic</span>
+    <span class="kw">Clairvoyant Reading</span>
+    <span class="kw">Spiritual Psychic Reading</span>
+    <span class="kw">Psychic Advisor</span>
+    <span class="kw">Medium Reading</span>
+    <span class="kw">Tarot Card Reading</span>
+    <span class="kw">Love And Relationship Reading</span>
+    <span class="kw">Soulmate Psychic Reading</span>
+    <span class="kw">Norfolk VA</span>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title">Contact Psychic Norfolk</h2>
+    <hr class="divider"/>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>📍 Visit or Call Us</h3>
+
+        <div class="contact-detail">
+          <span class="cicon">📌</span>
+          <div><strong>Address</strong><br/>440 Monticello Ave #1830<br/>Norfolk, VA 23510</div>
+        </div>
+
+        <div class="contact-detail">
+          <span class="cicon">📞</span>
+          <div><strong>Phone</strong><br/><a href="tel:7572573053">757-257-3053</a></div>
+        </div>
+
+        <div class="contact-detail">
+          <span class="cicon">🌐</span>
+          <div><strong>Website</strong><br/><a href="http://callpsychicnow.com/" target="_blank">callpsychicnow.com</a></div>
+        </div>
+
+        <div class="contact-detail">
+          <span class="cicon">🗺️</span>
+          <div><strong>Google Maps</strong><br/><a href="https://www.google.com/maps?cid=16881233408042557387" target="_blank">View on Google Maps</a></div>
+        </div>
+
+        <div style="margin-top:1.5rem;">
+          <a class="btn-primary" href="tel:7572573053" style="display:inline-block;">📞 Call Now for a Reading</a>
+        </div>
+      </div>
+
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3192.608259309034!2d-76.2881148!3d36.851856999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89ba9811f74bf37d%3A0xea46305810d55fcb!2sPsychic%20Norfolk!5e0!3m2!1sen!2s!4v1782696620036!5m2!1sen!2s" width="600" height="420" style="border:0;width:100%;border-radius:10px;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© Psychic Norfolk — All Rights Reserved &nbsp;|&nbsp;
+    <a href="tel:7572573053">757-257-3053</a> &nbsp;|&nbsp;
+    <a href="http://callpsychicnow.com/" target="_blank">callpsychicnow.com</a> &nbsp;|&nbsp;
+    440 Monticello Ave #1830, Norfolk, VA 23510
+  </p>
+  <p style="margin-top:.5rem;font-size:.78rem;color:rgba(255,255,255,.3);">
+    Psychic Reading | Tarot Reading | Love Psychic | Relationship Psychic | Clairvoyant Reading | Spiritual Psychic Reading | Norfolk VA
+  </p>
+</footer>
+
+</body>
+</html>
